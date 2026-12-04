@@ -1,4 +1,10 @@
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/qingfeng-dev29/token-radar-entry/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/qingfeng-dev29/token-radar-entry/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+
 # Token Radar — a pre-token launch radar (model radar-2)
+
+An entry to make.fun's [“Build the best token launch radar” bounty](https://make.fun/bounty/token-radar-01).
 
 Ranks every protocol in the sealed DefiLlama snapshot that records no token — and is not a
 wrapped, staked or bridged product of one that trades — by the value a token launch would
